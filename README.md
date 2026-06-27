@@ -103,17 +103,17 @@ vision-service\start.bat
 vision-service\venv\Scripts\python.exe vision-service\app.py
 ```
 Runs at `http://localhost:8000`
----
+
 Processing Speed Tips
 Set Frame Decimator to 2 or 3 — YOLOv8 skips intermediate frames (big speedup, minimal quality loss)
 Use yolov8n.pt (Nano) — fastest model, good enough for most CCTV footage
 A 5-second 24fps video processes in ~15–40 seconds on CPU
----
+
 Fallback Mode
 If the Python service is not running, the system switches to a browser-based fallback using:
 Canvas pixel LUT for gamma/contrast/brightness
 Motion-difference detection for rough human tracking (no real neural network)
----
+
 API Reference
 Method	Endpoint	Description
 POST	`/api/upload`	Upload video file
