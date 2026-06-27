@@ -1,10 +1,10 @@
 Night Sight 2.0
+---
 An AI-powered full-stack surveillance dashboard that enhances dark/night-time CCTV footage and detects human intruders in real time using YOLOv8.
 The UI uses a cyberpunk tech aesthetic — deep navy/black background, cyan neon accents (`#00f5ff`), and three custom fonts:
 Orbitron — headings and titles (futuristic display font)
 Rajdhani — body/UI text (clean tech sans-serif)
 Share Tech Mono — terminal logs, labels, data readouts (monospace)
----
 How It Works — AI Explained
 Night Sight 2.0 is AI-powered in two specific ways:
 1. YOLOv8 Neural Network (Real AI Detection)
