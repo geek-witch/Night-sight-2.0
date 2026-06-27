@@ -6,3 +6,10 @@ coverage/
 *.log
 .env*
 !.env.example
+node_modules/
+vision-service/venv/
+vision-service/__pycache__/
+server/uploads/
+server/outputs/
+*.pyc
+*.pt
