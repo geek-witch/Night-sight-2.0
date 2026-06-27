@@ -1,0 +1,6 @@
+{
+  "name": "Night Sight 2.0",
+  "description": "AI-powered low-light CCTV surveillance dashboard that enhances dark video footage and detects intruders/humans using YOLOv8 computer vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
